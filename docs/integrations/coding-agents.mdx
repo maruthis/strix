@@ -18,6 +18,11 @@ npx skills add maruthis/strix
 | `penetration-testing-with-strix` | Run headless scans against code, URLs, domains, or IPs with budget caps, and read the results |
 | `fix-security-vulnerabilities-with-strix` | Triage findings, fix root causes, and re-run Strix to verify each fix |
 | `ci-security-scanning-with-strix` | Add PR security scanning to GitHub Actions or any CI |
+| `application-security-testing` | Assess a whole product: choose the right test for each asset, then rank the findings into one remediation plan |
+| `web-app-penetration-testing` | Black-box pentest of a live web app or staging site — scope, credentials, and multi-account access-control testing |
+| `api-security-testing` | Test a REST/GraphQL API against the OWASP API Security Top 10 — schema-driven enumeration, BOLA/IDOR, authz |
+| `owasp-top-10-testing` | Systematic OWASP Top 10 assessment with honest per-category coverage |
+| `find-security-vulnerabilities-in-code` | White-box security review of a repo or working tree, with exploits to confirm findings |
 
 Install a single skill with `npx skills add maruthis/strix --skill penetration-testing-with-strix`, or use one without installing:
 
@@ -25,7 +30,7 @@ Install a single skill with `npx skills add maruthis/strix --skill penetration-t
 npx skills use maruthis/strix@penetration-testing-with-strix | claude
 ```
 
-All three skills install and run this fork
+All eight skills install and run this fork
 (`pip install "strix-agent @ git+https://github.com/maruthis/strix"`), not the
 upstream `strix-agent` package, so an agent following them gets this fork's
 own changes rather than the vendor's. Runs locally in a Docker sandbox with

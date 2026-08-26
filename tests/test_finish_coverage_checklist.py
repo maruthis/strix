@@ -22,6 +22,7 @@ def _finish(**kwargs: object) -> dict[str, object]:
         "technical_analysis": "analysis",
         "recommendations": "recommendations",
         "coverage_checklist": _full_checklist(),
+        "agent_graph": {},
     }
     defaults.update(kwargs)
     return _do_finish(**defaults)  # type: ignore[arg-type]
